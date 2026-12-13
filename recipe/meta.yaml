@@ -3,7 +3,7 @@
 
 package:
   name: r-fritools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 37c267de6800ca8d156cda0afb5b180afee720098143b5c673bcf2bd9c3f99ac
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
